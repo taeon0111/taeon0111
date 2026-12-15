@@ -1,53 +1,23 @@
 ## About me
 
-방송·미디어 인프라 구축 및 운영 경력 **3년**. KBS 본사와 지역총국의 서버·스토리지·네트워크 운영을 담당했습니다.
+방송·미디어 인프라 구축 및 운영 경력 **3년**. KBS 본사·지역총국의 서버, 스토리지, 네트워크 운영을 담당했습니다.
+데이터 마이그레이션, 고가용성 검증, 장애 대응 및 자동화 경험을 바탕으로 **Cloud Infrastructure · DevOps** 영역으로 전문성을 확장하고 있습니다.
 
-- KBS 4개 지역총국 풀파일 시스템 전환 및 데이터 마이그레이션
-- 엔터프라이즈 스토리지 구축, 이중화 검증 및 장애 대응
-- 스크립트 기반 업무 환경 설정 및 반복 작업 자동화
+## Tech Stack
 
-현재 실무 경험을 바탕으로 Cloud Infrastructure와 DevOps 영역으로 전문성을 확장하고 있습니다.
+| Domain | Technologies |
+| :--- | :--- |
+| Systems | Linux (CentOS) · Windows Server · macOS · iDRAC |
+| Storage | Hitachi · QNAP · EMC Isilon · NAS/SAN/DAS · RAID · Failover |
+| Network | NIC Teaming · Fibre Channel · NFS · SMB/CIFS |
+| Automation | Shell · Batch Script · SyncBackPro |
+| Learning & Labs | Python · SQL · HTML · Docker · VMware |
 
-## Engineering toolkit
+## Projects
 
-**Hands-on experience**
-
-<img src="https://skillicons.dev/icons?i=linux,windows,apple,bash&theme=light" alt="Linux, Windows, macOS, Bash"/>
-
-- **Systems** · CentOS, Windows Server, macOS, Dell iDRAC
-- **Storage** · Hitachi, QNAP, EMC Isilon, RAID, LUN, Failover
-- **Network** · NIC Teaming, Fibre Channel, NFS, SMB/CIFS
-- **Operations** · Monitoring, log analysis, backup & recovery, SyncBackPro, Batch Script
-
-**Learning & personal development**
-
-<img src="https://skillicons.dev/icons?i=python,mysql,html,docker&theme=light" alt="Python, SQL, HTML, Docker"/>
-
-Python · SQL · HTML · Docker · VMware · AI-assisted development
-
-## Featured projects
-
-### [Infrastructure Portfolio ↗](https://taeon0111.github.io/infrastructure-portfolio/)
-
-실무 사례 6개를 담은 기술 포트폴리오. KBS 시스템 전환, 스토리지 고가용성 검증, 서버·네트워크 운영, 자동화 및 장애 대응 경험을 정리했습니다.
-
-### [Personal Web Tools ↗](https://taeon0111.github.io/infrastructure-portfolio/#labs)
-
-AI를 활용한 취업 지원 현황판, 여행 일정 관리, 오픽 연습 도구.
+**[Infrastructure Portfolio](https://taeon0111.github.io/infrastructure-portfolio/)** — 인프라 구축·운영 실무 사례 6개  
+**[Personal Web Tools](https://taeon0111.github.io/infrastructure-portfolio/#labs)** — AI 활용 개인용 웹 도구 개발
 
 ## Certifications
 
-- SQL 개발자 (SQLD) · 2024.12
-- 데이터분석 준전문가 (ADsP) · 2024.11
-- 리눅스마스터 2급 · 2021.04
-- 네트워크관리사 2급 · 2020.12
-
----
-
-<div align="center">
-
-*Build reliably. Keep learning.*
-
-Busan, South Korea
-
-</div>
+`리눅스마스터 2급` `네트워크관리사 2급` `SQLD` `ADsP`
