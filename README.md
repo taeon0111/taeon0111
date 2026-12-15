@@ -1,14 +1,14 @@
-## <img src="assets/sage-accent.svg" width="5" height="22" alt=""> &nbsp;About me
+### <img src="assets/sage-accent.svg" width="5" height="22" alt=""> &nbsp;About me
 
-<br>
+---
 
 방송·미디어 인프라 구축 및 운영 경력 **3년**. KBS 본사·지역총국의 서버, 스토리지, 네트워크 운영을 담당했습니다.  
 데이터 마이그레이션 · 고가용성 검증 · 장애 대응 · 자동화 경험을 기반으로<br>
 **Cloud Infrastructure / DevOps** 영역으로 전문성을 확장하고 있습니다.
 
-## <img src="assets/sage-accent.svg" width="5" height="22" alt=""> &nbsp;Tech Stack
+### <img src="assets/sage-accent.svg" width="5" height="22" alt=""> &nbsp;Tech Stack
 
-<br>
+---
 
 | Domain | Technologies |
 | :--- | :--- |
@@ -18,16 +18,16 @@
 | **Automation** | Shell · Batch Script · SyncBackPro |
 | **Learning & Labs** | Python · SQL · HTML · Docker · VMware |
 
-## <img src="assets/sage-accent.svg" width="5" height="22" alt=""> &nbsp;Projects
+### <img src="assets/sage-accent.svg" width="5" height="22" alt=""> &nbsp;Projects
 
-<br>
+---
 
 **[Infrastructure Portfolio ↗](https://taeon0111.github.io/)** — 인프라 구축·운영 실무 사례 6개
 
 **[Personal Web Tools ↗](https://taeon0111.github.io/#labs)** — AI 활용 개인용 웹 도구 개발
 
-## <img src="assets/sage-accent.svg" width="5" height="22" alt=""> &nbsp;Certifications
+### <img src="assets/sage-accent.svg" width="5" height="22" alt=""> &nbsp;Certifications
 
-<br>
+---
 
 <img src="assets/certifications-sage-v2.svg" alt="리눅스마스터 2급 · 네트워크관리사 2급 · SQLD · ADsP" width="457">
