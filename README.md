@@ -1,13 +1,3 @@
-<div align="center">
-
-<h1>TAEON.</h1>
-<p><code>INFRASTRUCTURE &amp; SYSTEM ENGINEER</code></p>
-
-**안정적인 시스템을 만드는 엔지니어**
-
-
-</div>
-
 ## About me
 
 방송·미디어 인프라 구축 및 운영 경력 **3년**. KBS 본사와 지역총국의 서버·스토리지·네트워크 운영을 담당했습니다.
