@@ -20,9 +20,9 @@
 
 ## <img src="assets/sage-accent.svg" width="5" height="19" align="absmiddle" alt=""> &nbsp;Projects
 
-<a href="https://taeon0111.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-infra-dark.svg?v=3"><img src="assets/project-infra-light.svg?v=3" width="191" height="22" align="absmiddle" alt="Infrastructure Portfolio ↗"></picture></a> — 인프라 구축·운영 실무 사례 6개
+<a href="https://taeon0111.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-infra-dark.svg?v=4"><img src="assets/project-infra-light.svg?v=4" width="191" height="22" align="absmiddle" alt="Infrastructure Portfolio ↗"></picture></a> — 인프라 구축·운영 실무 사례 6개
 
-<a href="https://taeon0111.github.io/#labs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-tools-dark.svg?v=3"><img src="assets/project-tools-light.svg?v=3" width="169" height="22" align="absmiddle" alt="Personal Web Tools ↗"></picture></a> — AI 활용 개인용 웹 도구 개발
+<a href="https://taeon0111.github.io/#labs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-tools-dark.svg?v=4"><img src="assets/project-tools-light.svg?v=4" width="169" height="22" align="absmiddle" alt="Personal Web Tools ↗"></picture></a> — AI 활용 개인용 웹 도구 개발
 
 <br>
 

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="191" height="22" viewBox="0 0 191 22">
-  <g fill="#A3B18A">
+  <g fill="#B9C7A5">
     <text x="0" y="16" font-family="Arial, Liberation Sans, sans-serif" font-size="16" font-weight="bold" textLength="168" lengthAdjust="spacingAndGlyphs">Infrastructure Portfolio</text>
-    <path d="M175 16l10-10m-8 0h8v8" fill="none" stroke="#A3B18A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M175 16l10-10m-8 0h8v8" fill="none" stroke="#B9C7A5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 </svg>
