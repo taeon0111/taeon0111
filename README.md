@@ -1,67 +1,91 @@
 <div align="center">
 
-# TAEYEON KIM
-**Infrastructure & System Engineer**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,100:164E85&height=170&section=header&text=TAEYEON%20KIM&fontSize=46&fontColor=FFFFFF&fontAlignY=42&desc=INFRASTRUCTURE%20%2F%20SYSTEM%20ENGINEERING&descSize=13&descAlignY=68" alt="TAEYEON KIM — Infrastructure / System Engineering"/>
 
-방송·미디어 인프라 구축·운영 **3년** · 스토리지·네트워크 이중화 및 운영 자동화
+### 김태연 · Infrastructure & System Engineer
 
-<p>
-  <a href="https://taeon0111.github.io/infrastructure-portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-taeon0111.github.io-1B64DA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/taeyeon-kim-infra/">
-    <img src="https://img.shields.io/badge/LinkedIn-taeyeon--kim--infra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:fhwm3303@naver.com">
-    <img src="https://img.shields.io/badge/Email-fhwm3303%40naver.com-334155?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Email" />
-  </a>
-</p>
+**Build reliably. Operate thoughtfully. Keep learning.**
+
+안정적인 인프라를 구축하고, 기술로 운영 효율을 높입니다.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://taeon0111.github.io/infrastructure-portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-164E85?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/taeyeon-kim-infra/)
+[![Email](https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:fhwm3303@naver.com)
+
+<br>
+
+| **3 YEARS** | **4 STATIONS** | **3 STORAGE TYPES** |
+| :---: | :---: | :---: |
+| 인프라 실무 | KBS 지역총국 전환 | NAS · SAN · DAS |
 
 </div>
 
----
+<br>
 
-### Core Tech Stack
+## 01 — About me
+
+방송·미디어 인프라 구축 및 운영 경력 3년. KBS 본사 및 지역총국의 서버·스토리지·네트워크 운영, 데이터 마이그레이션, 고가용성 검증 및 장애 대응을 수행했습니다.
+
+실무 경험을 기반으로 **Cloud Infrastructure · DevOps · Infrastructure Automation** 영역으로 전문성을 확장하고 있습니다.
+
+`Based in Busan, South Korea` · `Open to opportunities`
+
+## 02 — Engineering toolkit
+
+**PRODUCTION EXPERIENCE**
+
+![Linux](https://img.shields.io/badge/Linux-334155?style=flat-square&logo=linux&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows_Server-334155?style=flat-square)
+![Storage](https://img.shields.io/badge/Enterprise_Storage-164E85?style=flat-square)
+![Network](https://img.shields.io/badge/Networking-164E85?style=flat-square)
+![Shell](https://img.shields.io/badge/Shell_%2F_Batch-334155?style=flat-square&logo=gnubash&logoColor=white)
+
+| Domain | Technologies & experience |
+| :--- | :--- |
+| **Systems** | CentOS · Windows Server · macOS · Dell iDRAC |
+| **Storage** | Hitachi · QNAP · EMC Isilon · RAID · LUN · Failover |
+| **Networking** | NIC Teaming · Fibre Channel · NFS · SMB/CIFS · TCP/IP |
+| **Operations** | Monitoring · Log analysis · Troubleshooting · Backup & recovery |
+| **Automation** | Shell · Batch Script · SyncBackPro |
+
+**LEARNING & PERSONAL DEVELOPMENT**
+
+`Python` `SQL` `HTML` `Docker` `VMware` `AI-assisted Development`
+
+## 03 — Selected work
+
+### [Infrastructure Portfolio ↗](https://taeon0111.github.io/infrastructure-portfolio/)
+
+실제 인프라 운영 경험을 정리한 웹 포트폴리오. 상세 사례, 기술 스택, 경력 및 개인 프로젝트를 확인할 수 있습니다.
+
+| Case | Highlights |
+| :--- | :--- |
+| [01 / KBS 풀파일 시스템 전환](https://taeon0111.github.io/infrastructure-portfolio/#case-kbs) | 4개 지역총국 전환 · 데이터 검증 · 우수사원 선정 |
+| [02 / Storage & High Availability](https://taeon0111.github.io/infrastructure-portfolio/#case-availability) | RAID · 컨트롤러 Failover 검증 |
+| [03 / Server Infrastructure](https://taeon0111.github.io/infrastructure-portfolio/#case-server) | 물리 서버 구축 · OS 운영 |
+| [04 / Network Redundancy](https://taeon0111.github.io/infrastructure-portfolio/#case-network) | NIC Teaming · 연결 검증 |
+| [05 / Automation](https://taeon0111.github.io/infrastructure-portfolio/#case-automation) | 업무 환경 설정 · 스크립트 |
+| [06 / Incident Management](https://taeon0111.github.io/infrastructure-portfolio/#case-incident) | 단종 장비 대체 수급 · 장애 대응 |
+
+[Source repository ↗](https://github.com/taeon0111/infrastructure-portfolio)
+
+### [Infrastructure Operations Scripts ↗](https://github.com/taeon0111/infra-ops-scripts)
+
+Linux 서버 헬스체크, Windows 시작 프로그램 제어, 스토리지 이전 체크리스트 및 장애 대응 런북.
+
+## 04 — Certifications
+
+| Infrastructure | Data |
+| :--- | :--- |
+| 리눅스마스터 2급 | SQLD |
+| 네트워크관리사 2급 | ADsP |
+
+---
 
 <div align="center">
 
-**OS & Server**  
-<img src="https://img.shields.io/badge/CentOS-262577?style=flat-square&logo=centos&logoColor=white" alt="CentOS" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-<img src="https://img.shields.io/badge/Windows%20Server-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows Server" />
-<img src="https://img.shields.io/badge/macOS-111111?style=flat-square&logo=apple&logoColor=white" alt="macOS" />
-<img src="https://img.shields.io/badge/Dell%20iDRAC-007DB8?style=flat-square&logo=dell&logoColor=white" alt="Dell iDRAC" />
+**Infrastructure today. Cloud engineering next.**
 
-**Storage & Network**  
-<img src="https://img.shields.io/badge/NAS%20%C2%B7%20SAN%20%C2%B7%20DAS-1E293B?style=flat-square" alt="NAS SAN DAS" />
-<img src="https://img.shields.io/badge/Hitachi%20%C2%B7%20QNAP%20%C2%B7%20EMC-334155?style=flat-square" alt="Hitachi QNAP EMC" />
-<img src="https://img.shields.io/badge/NIC%20Teaming-0F766E?style=flat-square" alt="NIC Teaming" />
-<img src="https://img.shields.io/badge/Fibre%20Channel-0F766E?style=flat-square" alt="Fibre Channel" />
-<img src="https://img.shields.io/badge/NFS%20%C2%B7%20SMB%20%C2%B7%20TCP%2FIP-0369A1?style=flat-square" alt="NFS SMB TCP/IP" />
-
-**Automation & Virtualization**  
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
-<img src="https://img.shields.io/badge/Batch%20Script-4D4D4D?style=flat-square&logo=windowsterminal&logoColor=white" alt="Batch Script" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white" alt="VMware" />
+[Portfolio](https://taeon0111.github.io/infrastructure-portfolio/) · [LinkedIn](https://www.linkedin.com/in/taeyeon-kim-infra/) · [Contact](mailto:fhwm3303@naver.com)
 
 </div>
-
----
-
-### What I Do
-
-- **Broadcast & Enterprise Infrastructure (3년)** — KBS 본사·지역총국 정보시스템 구축, 운영 및 유지보수
-- **High Availability & Migration** — 스토리지 컨트롤러 Failover 검증, NIC Teaming 이중화, 대용량 데이터 마이그레이션
-- **Automation & Troubleshooting** — 로그·하드웨어 상태 기반 원인 분석, Shell·Batch 스크립트 기반 반복 작업 자동화
-
-### Certifications
-
-`리눅스마스터 2급 (KAIT)` · `네트워크관리사 2급 (ICQA)` · `SQLD (한국데이터산업진흥원)` · `ADsP (한국데이터산업진흥원)`
-
-### Featured Repositories
-
-- **[infrastructure-portfolio](https://github.com/taeon0111/infrastructure-portfolio)** — 실무 케이스 스터디 중심 IT 인프라 웹 포트폴리오 ([라이브 보기 ↗](https://taeon0111.github.io/infrastructure-portfolio/))
-- **[infra-ops-scripts](https://github.com/taeon0111/infra-ops-scripts)** — Linux 서버 헬스체크, Windows 시작 프로그램 제어, 스토리지 이전 체크리스트, 장애 대응 런북
