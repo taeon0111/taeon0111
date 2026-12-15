@@ -1,6 +1,7 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:292524,100:57534E&height=155&text=Taeyeon%20Kim&fontSize=46&fontColor=FAFAF9&fontAlignY=43&desc=INFRASTRUCTURE%20%26%20SYSTEM%20ENGINEER&descSize=13&descAlignY=72" alt="Taeyeon Kim — Infrastructure & System Engineer"/>
+<h1>Taeyeon Kim</h1>
+<p><code>INFRASTRUCTURE &amp; SYSTEM ENGINEER</code></p>
 
 **김태연 · 안정적인 시스템을 만드는 엔지니어**
 
