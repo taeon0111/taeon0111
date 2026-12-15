@@ -5,8 +5,6 @@
 
 **안정적인 시스템을 만드는 엔지니어**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-78716C?style=for-the-badge&logo=githubpages&logoColor=white)](https://taeon0111.github.io/infrastructure-portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-57534E?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/taeyeon-kim-infra/)
 
 </div>
 
@@ -60,6 +58,6 @@ AI를 활용한 취업 지원 현황판, 여행 일정 관리, 오픽 연습 도
 
 *Build reliably. Keep learning.*
 
-Busan, South Korea · [Portfolio](https://taeon0111.github.io/infrastructure-portfolio/) · [LinkedIn](https://www.linkedin.com/in/taeyeon-kim-infra/)
+Busan, South Korea
 
 </div>
