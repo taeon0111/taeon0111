@@ -43,12 +43,6 @@ Python · SQL · HTML · Docker · VMware · AI-assisted development
 
 실무 사례 6개를 담은 기술 포트폴리오. KBS 시스템 전환, 스토리지 고가용성 검증, 서버·네트워크 운영, 자동화 및 장애 대응 경험을 정리했습니다.
 
-[Live portfolio](https://taeon0111.github.io/infrastructure-portfolio/) · [Source code](https://github.com/taeon0111/infrastructure-portfolio)
-
-### [Infrastructure Ops Scripts ↗](https://github.com/taeon0111/infra-ops-scripts)
-
-Linux 서버 헬스체크, Windows 시작 프로그램 제어, 스토리지 이전 체크리스트 및 장애 대응 런북.
-
 ### [Personal Web Tools ↗](https://taeon0111.github.io/infrastructure-portfolio/#labs)
 
 AI를 활용한 취업 지원 현황판, 여행 일정 관리, 오픽 연습 도구.
