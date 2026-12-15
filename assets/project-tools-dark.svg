@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="169" height="22" viewBox="0 0 169 22">
-  <g fill="#9CA3AF">
+  <g fill="#E6EDF3">
     <text x="0" y="16" font-family="Arial, Liberation Sans, sans-serif" font-size="16" font-weight="bold" textLength="146" lengthAdjust="spacingAndGlyphs">Personal Web Tools</text>
-    <path d="M153 16l10-10m-8 0h8v8" fill="none" stroke="#9CA3AF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M153 16l10-10m-8 0h8v8" fill="none" stroke="#E6EDF3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 </svg>
