@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Taeyeon Kim</h1>
+<h1>TAEYEON KIM</h1>
 <p><code>INFRASTRUCTURE &amp; SYSTEM ENGINEER</code></p>
 
 **김태연 · 안정적인 시스템을 만드는 엔지니어**
