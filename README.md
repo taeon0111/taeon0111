@@ -1,13 +1,12 @@
 <div align="center">
 
-<h1>TAEYEON KIM</h1>
+<h1>TAEON.</h1>
 <p><code>INFRASTRUCTURE &amp; SYSTEM ENGINEER</code></p>
 
-**김태연 · 안정적인 시스템을 만드는 엔지니어**
+**안정적인 시스템을 만드는 엔지니어**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-78716C?style=for-the-badge&logo=githubpages&logoColor=white)](https://taeon0111.github.io/infrastructure-portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-57534E?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/taeyeon-kim-infra/)
-[![Email](https://img.shields.io/badge/Email-44403C?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:fhwm3303@naver.com)
 
 </div>
 
